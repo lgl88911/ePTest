@@ -1,0 +1,7 @@
+<screen permanent="true">
+	<view>
+		<lv_button align="center">
+			<lv_label text="Hello LVGL XML Editor" />
+		</lv_button>
+	</view>
+</screen>
