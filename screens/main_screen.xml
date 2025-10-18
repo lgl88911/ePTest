@@ -1,7 +1,9 @@
 <screen permanent="true">
-	<view>
-		<lv_button align="center">
+	<view flex_flow="column">
+		<lv_button align="center" floating="true">
 			<lv_label text="Hello LVGL XML Editor" />
 		</lv_button>
+		<my_group_button />
+		<my_button my_name="Frank" width="200" />
 	</view>
 </screen>

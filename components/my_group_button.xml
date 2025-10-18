@@ -1,0 +1,7 @@
+<component>
+	<view width="content" height="content" flex_flow="row">
+		<lv_button style_bg_color="0xFF0000" />
+		<lv_button style_bg_color="0x00FF00" />
+		<lv_button style_bg_color="0x0000FF" />
+	</view>
+</component>
